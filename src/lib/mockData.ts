@@ -1,0 +1,92 @@
+export const MOCK_SERVICES = [
+  {
+    title: "Ayushman Bharat PM-JAY",
+    domain: "healthcare",
+    scheme_name: "PM-JAY",
+    state: "National",
+    language: "Hindi",
+    reading_level: "simple",
+    eligibility_group: "Low-income families, daily wage workers",
+    summary: "National Health Protection Scheme providing coverage of up to 5 lakh rupees per family per year for hospitalization.",
+    summary_simple: "Sarkar aapko ₹5,00,000 tak ka muft ilaj degi hospital mein. Yeh garib parivaron aur mazdooron ke liye hai.",
+    benefits: "Free major surgery, treatment, and medicines at all government and selected private hospitals.",
+    required_documents: "Aadhaar Card, Ration Card",
+    document_checklist: ["Aadhaar card of all family members", "Ration card (BPL/Priority)", "Mobile number linked to Aadhaar"],
+    application_steps: ["Visit the nearest government hospital", "Find the PM-JAY help desk (Ayushman Mitra)", "Verify tags with your Aadhaar"],
+    next_steps: "Find your nearest help desk by calling 14555.",
+    impact_description: "Saving families from debt due to high medical bills and ensuring 'Health for All'.",
+    keywords: ["health insurance", "free treatment", "hospital", "modicare", "treatment"],
+    source_label: "National Health Authority"
+  },
+  {
+    title: "Pradhan Mantri Matru Vandana Yojana",
+    domain: "healthcare",
+    scheme_name: "PMMVY",
+    state: "National",
+    language: "Hindi",
+    reading_level: "simple",
+    eligibility_group: "Pregnant women and lactating mothers",
+    summary: "Financial assistance program for the first-born child to ensure proper nutrition and health.",
+    summary_simple: "Pehli baar maa banne par sarkar ₹5,000 degi. Yeh paisa maa aur bacche ke acche khane-peene ke liye hai.",
+    benefits: "Direct cash transfer of ₹5,000 in three installments.",
+    required_documents: "MCP Card (Mamta card), Aadhaar Card, Bank Passbook",
+    document_checklist: ["MCP Card (Mamta card)", "Aadhaar card of mother", "Aadhaar card of husband", "Bank account details"],
+    application_steps: ["Go to your local Anganwadi center", "Fill the PMMVY Form A", "Submit MCP card copy"],
+    next_steps: "Talk to your local Anganwadi worker for the first installment.",
+    impact_description: "Reducing infant mortality and promoting better maternal nutrition in rural villages.",
+    keywords: ["baby", "pregnancy", "mother", "nutrition", "cash reward"],
+    source_label: "Ministry of Women and Child Development"
+  },
+  {
+    title: "Indira Gandhi Old Age Pension",
+    domain: "pension",
+    scheme_name: "IGNOAPS",
+    state: "National",
+    language: "Hindi",
+    reading_level: "simple",
+    eligibility_group: "Citizens aged 60 and above below poverty line",
+    summary: "Social security pension to provide financial dignity to senior citizens.",
+    summary_simple: "Buzurgon ko samman se jeene ke liye har mahine ₹200-₹500 ki pension di jaati hai.",
+    benefits: "Monthly financial support directly to the bank account.",
+    required_documents: "Aadhaar Card, Age Proof, BPL Card, Bank Account",
+    document_checklist: ["Age proof (Voter ID or Aadhaar)", "BPL Ration Card", "Bank passbook photocopy", "Two passport size photos"],
+    application_steps: ["Visit the Block Development Office (BDO)", "Meet the Social Welfare Officer", "Submit the application form"],
+    next_steps: "Check your bank account monthly for the pension credit.",
+    impact_description: "Providing dignity and independence to our elders who have no other support.",
+    keywords: ["old age", "pension", "senior citizen", "monthly money", "dignity"],
+    source_label: "Ministry of Rural Development"
+  },
+  {
+    title: "Post Matric Scholarship (SC/ST)",
+    domain: "public_service",
+    scheme_name: "PMS-SC",
+    state: "National",
+    language: "English",
+    reading_level: "simple",
+    eligibility_group: "Students from SC/ST families pursuing higher education",
+    summary: "Scholarship to ensure higher education for underpriviliged students by covering tuition and living costs.",
+    summary_simple: "10th ke baad padhai jaari rakhne ke liye sarkar poori fees aur kharcha degi.",
+    benefits: "Full reimbursement of college fees + monthly stipend.",
+    required_documents: "Caste Certificate, Income Certificate, Fee Receipt",
+    document_checklist: ["Caste certificate (Official)", "Income certificate (< ₹2.5 Lakh/yr)", "Previous year marksheet", "College admission receipt"],
+    application_steps: ["Register on National Scholarship Portal", "Select Post-Matric SC scheme", "Upload scanned documents"],
+    next_steps: "Ask your college clerk to verify your online application.",
+    impact_description: "Empowering students from marginalized communities to become doctors, engineers, and leaders.",
+    keywords: ["college", "scholarship", "dalit", "education", "fees"],
+    source_label: "Ministry of Social Justice"
+  }
+];
+
+export const MOCK_USER_MEMORY = [
+  {
+    user_id: "demo-user-1",
+    preferred_language: "Hindi",
+    last_topic: "Ayushman Bharat details",
+    last_domain: "healthcare",
+    state: "Delhi",
+    user_tags: ["senior_citizen_care", "laborer"],
+    recent_questions: ["Mere papa ke liye doctor ka kharcha?", "Ayushman card kaise banega?"],
+    last_summary: "The user is looking for hospital support for his elderly father in Delhi.",
+    updated_at: new Date().toISOString()
+  }
+];
